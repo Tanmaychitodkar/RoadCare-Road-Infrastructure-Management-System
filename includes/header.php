@@ -18,7 +18,7 @@ require_once __DIR__ . '/../config/config.php';
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container-fluid">
             <a class="navbar-brand" href="<?php echo SITE_URL; ?>">
-                <img src="<?php echo SITE_URL; ?>assets/img/logo.png" alt="<?php echo SITE_NAME; ?>" height="40" class="d-inline-block align-top">
+                <img src="<?php echo SITE_URL; ?>assets/img/RoadCareLogo.png" alt="<?php echo SITE_NAME; ?>" height="40" class="d-inline-block align-top">
                 <?php echo SITE_NAME; ?>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
