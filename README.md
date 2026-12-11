@@ -74,7 +74,7 @@ RoadCare is a web-based platform designed to simplify road infrastructure issue 
 
 **Degree:** B.Tech Computer Engineering  
 **Institute:** SVKM's Institute of Technology, Dhule  
-**Academic Year:** 2026–2027
+
 
 ## 👨‍💻 Developer
 
